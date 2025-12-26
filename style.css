@@ -1,0 +1,189 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+body { background-color: #ffffff; color: #333; line-height: 1.6; overflow-x: hidden; }
+
+:root { --purple: #6c5ce7; --orange: #ff9f43; --light-bg: #f8f9ff; }
+
+/* Header */
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: white; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+.logo-icon { background: var(--purple); color: white; padding: 4px 10px; border-radius: 5px; margin-right: 5px; font-weight: bold; }
+nav ul { display: flex; list-style: none; gap: 25px; }
+nav ul li a { text-decoration: none; color: #636e72; font-weight: 500; transition: 0.3s; }
+nav ul li a:hover { color: var(--orange); }
+.btn-contact { background: var(--orange); color: white; padding: 10px 25px; border-radius: 25px; text-decoration: none; font-weight: 600; }
+
+/* Hero Section - Fixed Image Alignment */
+.hero { display: flex; align-items: center; justify-content: space-between; padding: 80px 8%; min-height: 85vh; gap: 40px; }
+.hero-content { flex: 1.2; }
+.hero-content h1 { font-size: 65px; color: var(--purple); line-height: 1.1; margin: 10px 0; font-weight: 700; }
+.hero-subtitle { font-size: 18px; color: #555; margin-bottom: 30px; }
+
+.hero-image-container { flex: 1; position: relative; display: flex; justify-content: center; align-items: center; }
+.hero-img { width: 450px; position: relative; z-index: 2; border-radius: 20px; }
+.circle-bg { position: absolute; width: 420px; height: 420px; background: var(--purple); border-radius: 50%; z-index: 1; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+
+.hero-btns { display: flex; gap: 20px; align-items: center; }
+.btn-primary { background: var(--orange); color: white; padding: 15px 35px; border-radius: 30px; text-decoration: none; font-weight: 600; box-shadow: 0 10px 20px rgba(255,159,67,0.3); }
+.btn-text { color: var(--purple); text-decoration: none; border-bottom: 2px solid var(--purple); font-weight: 600; padding-bottom: 2px; }
+
+/* About Section Styles */
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-text p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.skills-wrapper h3 {
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Skills Pill Layout */
+.skills-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tag {
+    display: inline-block;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #636e72;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+/* Hover effect with Purple Theme */
+.tag:hover {
+    background: #6c5ce7;
+    color: #ffffff;
+    border-color: #6c5ce7;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(108, 92, 231, 0.2);
+}
+
+/* Section Title with Orange Accent */
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    color: #6c5ce7;
+    margin-bottom: 40px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ff9f43;
+    margin: 10px auto;
+}
+
+/* Experience & Education List */
+.experience-list { max-width: 950px; margin: 0 auto; }
+.exp-item { background: white; padding: 30px; border-radius: 15px; margin-bottom: 30px; border-left: 6px solid var(--purple); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.exp-item h3 { color: #333; margin-bottom: 5px; font-size: 24px; }
+.exp-item .date { display: block; color: var(--orange); font-weight: 600; margin-bottom: 15px; }
+.exp-item ul { padding-left: 20px; color: #555; }
+
+/* Grid Systems */
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.project-card { background: white; padding: 35px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-bottom: 4px solid var(--purple); transition: 0.3s; }
+.project-card:hover { transform: translateY(-10px); border-bottom-color: var(--orange); }
+.project-card.featured { background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%); color: white; border-bottom: none; }
+.project-card h3 { margin-bottom: 15px; font-size: 22px; }
+
+/* Education Section Styles */
+.section-padding {
+    padding: 80px 8%;
+}
+
+.light-bg {
+    background-color: #f8f9ff;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    color: #6c5ce7; /* Purple Theme */
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background: #ff9f43; /* Orange Accent */
+    margin: 10px auto;
+}
+
+.education-list {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.exp-item {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border-left: 6px solid #6c5ce7; /* Purple Border */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.exp-item:hover {
+    transform: translateY(-5px);
+}
+
+.exp-item h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.exp-item p {
+    color: #636e72;
+    margin-bottom: 5px;
+}
+
+.exp-item .date {
+    display: block;
+    color: #ff9f43; /* Orange Date */
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.board-info {
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+/* Footer */
+.footer-contact { background: #1a1a1a; color: white; padding: 80px 8% 40px; text-align: center; }
+.footer-contact p { margin: 12px 0; font-size: 18px; }
+.footer-contact a { color: var(--orange); text-decoration: none; transition: 0.3s; }
+.footer-contact a:hover { text-decoration: underline; }
+
+@media (max-width: 992px) {
+    .hero { flex-direction: column; text-align: center; padding-top: 40px; }
+    .hero-img { width: 80%; }
+    .circle-bg { width: 320px; height: 320px; }
+    .hero-btns { justify-content: center; }
+}
